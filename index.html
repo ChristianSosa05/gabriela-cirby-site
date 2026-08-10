@@ -56,7 +56,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(246,240,230,
 
 /* ── HERO ── */
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;padding-top:64px}
-.hero-bg{position:absolute;inset:0;background:linear-gradient(to right,rgba(92,61,30,0.82) 0%,rgba(92,61,30,0.45) 55%,rgba(107,163,200,0.12) 100%),url('https://images.unsplash.com/photo-1701036344362-6b3ae9edfc6c?w=1600&q=80') center/cover no-repeat}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(to right,rgba(92,61,30,0.82) 0%,rgba(92,61,30,0.45) 55%,rgba(107,163,200,0.12) 100%),url('images/temecula-best-kept-secret-seniors-downsizing.jpg') center/cover no-repeat}
 .hero-content{position:relative;z-index:2;max-width:600px;padding:60px 24px 60px 48px}
 .hero-eyebrow{font-size:0.68rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold-light);margin-bottom:18px;display:flex;align-items:center;gap:10px}
 .hero-eyebrow span{width:28px;height:1px;background:var(--gold);display:inline-block}
@@ -185,6 +185,21 @@ section.std.white{background:var(--white)}
 .blog-meta{font-size:0.7rem;color:var(--muted);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:28px;padding-bottom:28px;border-bottom:1px solid var(--parchment-dark)}
 .blog-body{font-size:0.92rem;line-height:1.9;color:var(--ink)}
 .blog-body p{margin-bottom:18px}
+.blog-body h2{font-family:var(--font-d);font-size:1.45rem;font-weight:700;color:var(--brown);line-height:1.25;margin:44px 0 16px}
+.blog-body h3{font-family:var(--font-d);font-size:1.1rem;font-weight:700;color:var(--sky-dark);line-height:1.3;margin:32px 0 12px}
+.blog-body .lede{font-size:1.02rem;line-height:1.75;color:var(--brown);font-weight:500;padding:20px 24px;background:var(--parchment);border-left:3px solid var(--gold);margin-bottom:32px}
+.blog-body ul,.blog-body ol{margin:0 0 20px 22px}
+.blog-body li{margin-bottom:12px;padding-left:4px}
+.blog-body .table-wrap{overflow-x:auto;margin:0 0 26px;-webkit-overflow-scrolling:touch}
+.blog-body table{border-collapse:collapse;width:100%;min-width:520px;font-size:0.83rem}
+.blog-body th{background:var(--brown);color:#fff;font-family:var(--font-b);font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;text-align:left;padding:12px 14px;vertical-align:bottom}
+.blog-body td{padding:12px 14px;border-bottom:1px solid var(--parchment-dark);vertical-align:top;line-height:1.6}
+.blog-body tbody tr:nth-child(even){background:var(--parchment)}
+.blog-body .src{font-size:0.75rem;color:var(--muted);line-height:1.6;margin:-14px 0 26px}
+.blog-body .cta-box{background:var(--parchment);border:1px solid var(--parchment-dark);padding:26px 28px;margin:36px 0 28px;text-align:center}
+.blog-body .cta-box p{margin-bottom:16px;font-size:0.95rem;color:var(--brown)}
+.blog-body .disclaimer{font-size:0.72rem;line-height:1.7;color:var(--muted);border-top:1px solid var(--parchment-dark);padding-top:22px;margin-top:40px}
+.blog-body .disclaimer strong{color:var(--brown)}
 
 /* ── FOOTER ── */
 footer{background:var(--ink);padding:36px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
@@ -782,6 +797,273 @@ function filterComm(region,btn){
 
 // BLOG POSTS — add new posts at the top of this array
 const SEED_POSTS=[
+  {id:'temecula-downsizing',title:'Temecula: Best Kept Secret for Seniors Downsizing',category:"Buyer's Guide",date:'August 6, 2026',
+   image:'images/temecula-best-kept-secret-seniors-downsizing.jpg',thumb:'images/temecula-best-kept-secret-seniors-downsizing-800.jpg',
+   excerpt:"Wine Country lifestyle, newer single-story homes, and a cost of living below the California average — without the coastal price tag that puts San Diego and Orange County out of reach.",
+   html:`
+<p class="lede">Temecula offers seniors a Wine Country lifestyle, newer single-story homes, and a cost of living below the California statewide average — all at a significantly lower price point than coastal San Diego or Orange County. Combined with senior services, a mild Mediterranean climate, and California's Proposition 19 property tax portability, it's one of Inland Southern California's most compelling downsizing destinations.</p>
+
+<h2>Is Temecula a good place to retire if you want Wine Country vibes but can't afford the beach?</h2>
+<p>Yes — and it's one of the most underrated downsizing moves in all of Southern California. Temecula offers a genuine Wine Country lifestyle, an inventory of single-story and low-maintenance homes, city-supported senior services, and a cost of living that sits below the California statewide average, according to California Budget &amp; Policy Center cost-of-living data — all without the coastal price tag that makes San Diego and Orange County increasingly out of reach for retirees.</p>
+
+<h2>The Affordability Case: Temecula vs. Coastal Southern California</h2>
+<p>Here's the honest comparison seniors ask me about most: what does your housing dollar actually buy in Temecula versus the coast?</p>
+<p>Temecula's median home prices have consistently tracked well below those of nearby coastal communities. The most recent comparative data available as of August 2026 — drawn from Redfin's Data Center — shows that Temecula's median sale price runs substantially lower than Carlsbad, Encinitas, Irvine, or Huntington Beach. For a senior selling a coastal home and buying in Temecula, that gap can mean the difference between carrying a mortgage into retirement and owning your next home outright.</p>
+<p>And Temecula's overall cost of living? It's reported as slightly above the U.S. average but below the California statewide average — a meaningful distinction in a state where most metros significantly exceed national benchmarks. California Budget &amp; Policy Center data consistently shows inland Riverside County markets like Temecula as more accessible alternatives to the coast.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Market</th><th>Relative Median Price</th><th>Housing Cost vs. CA Average</th><th>Senior Lifestyle Amenities</th></tr></thead>
+<tbody>
+<tr><td>Temecula, CA</td><td>Lower</td><td>Below CA statewide average</td><td>Wine Country, golf, senior programs, mild climate</td></tr>
+<tr><td>Carlsbad / Encinitas (San Diego Co.)</td><td>Significantly higher</td><td>Well above CA statewide average</td><td>Coastal access, urban amenities</td></tr>
+<tr><td>Irvine / Huntington Beach (Orange Co.)</td><td>Significantly higher</td><td>Well above CA statewide average</td><td>Coastal access, urban amenities</td></tr>
+</tbody></table></div>
+<p class="src">Sources: Redfin Data Center; Zillow Research. Figures represent the most recent available data as of mid-2026; verify current medians before making any financial decision.</p>
+<p>I walk my clients through this comparison all the time. A senior selling in Carlsbad or Irvine and buying in Temecula can often eliminate their mortgage entirely — and still land in a newer, single-story home with a low-maintenance HOA. That's a life-changing financial shift.</p>
+
+<h3>The Proposition 19 Advantage — Don't Leave It on the Table</h3>
+<p>Here's something many seniors don't realize until it's almost too late to plan for it: California's Proposition 19 allows qualifying homeowners aged 55 and older to transfer their existing property tax base to a new primary residence anywhere in California. That means if you've owned your coastal home for 20 years and your assessed value is far below market, you may be able to carry that lower tax base with you into Temecula.</p>
+<p>The rules have conditions — including timelines, value comparisons, and primary-residence requirements — so this isn't automatic. The California State Board of Equalization publishes the official Proposition 19 guidance, and I always recommend seniors review it with a tax advisor before assuming they qualify. But for those who do, it's one of the strongest financial arguments for downsizing within California rather than leaving the state.</p>
+<p>California's Proposition 13 also limits annual increases in assessed value for existing owners — so once you buy in Temecula, your property tax base is anchored at your purchase price and can only rise modestly each year, barring a reassessment event.</p>
+
+<h2>What Makes Temecula Actually Livable for Seniors</h2>
+<p>Affordability gets you in the door. Lifestyle keeps you there. Here's what Temecula genuinely delivers for seniors — not marketing copy, just what I see my clients respond to after they move.</p>
+
+<h3>Wine Country Without the Wine Country Price Tag</h3>
+<p>Temecula Valley Wine Country is the real deal — dozens of wineries and tasting rooms within a short drive of most residential neighborhoods, promoted by Visit Temecula Valley and recognized by Riverside County Economic Development as a major regional draw. The difference between Temecula and, say, Sonoma or Santa Barbara Wine Country is the price of the house you go home to at the end of the day.</p>
+
+<h3>Climate Built for Year-Round Outdoor Living</h3>
+<p>Temecula's Mediterranean/semi-arid climate — hot, dry summers and mild winters — means outdoor activities aren't a seasonal privilege. NOAA climate data confirms the pattern: more than 270 sunny days per year, with winters that rarely require more than a light jacket. For seniors coming from harsher-climate states, or even from foggy coastal California, this is a genuine quality-of-life upgrade.</p>
+
+<h3>A Housing Stock That Actually Fits Retirement</h3>
+<p>Temecula and surrounding communities — including Murrieta, Menifee, and Wildomar — have a substantial inventory of single-story homes and newer construction designed with retirement living in mind. Wider hallways, low-step entries, HOA-maintained landscaping, and community amenities are common in master-planned neighborhoods throughout the area.</p>
+<p>For seniors who want to stay connected to family while maintaining independence, California's ADU-friendly policies — detailed in the California Department of Housing &amp; Community Development ADU Handbook — allow homeowners to add an accessory dwelling unit on their property, which can house an adult child or caregiver. Temecula's planning and zoning resources at temeculaca.gov have the local implementation details.</p>
+<p>The AARP Livability Index and retirement relocation guides consistently cite Inland Southern California communities like Temecula and Murrieta as lower-cost alternatives to San Diego and Orange County for retirees seeking exactly this type of housing stock.</p>
+
+<h3>Healthcare and Senior Services That Matter</h3>
+<p>Access to quality healthcare is non-negotiable for most seniors I work with — and Temecula delivers. Temecula Valley Hospital provides general acute care locally, with larger medical systems in Murrieta and the broader Riverside County region offering specialist access and emergency services. The California Health &amp; Human Services Open Data portal has a hospital finder tool for verifying current services and locations.</p>
+<p>The City of Temecula also operates senior recreation programs, social activities, and educational workshops through its Parks &amp; Recreation department, and the Riverside Transit Agency provides transportation options — including paratransit services — for seniors with mobility limitations. You can verify current program offerings at temeculaca.gov.</p>
+<p>And for seniors who may face property tax strain in later years, the California State Controller's Office administers a Property Tax Postponement program for eligible seniors in Riverside County — worth knowing about even if you don't need it today.</p>
+
+<h3>A Growing Senior Community</h3>
+<p>You won't be out of place here. U.S. Census Bureau American Community Survey data shows a significant and growing share of Temecula residents aged 55 and older, reflecting both long-term homeowners and in-migration of empty nesters and retirees. Riverside County overall has a rising median age and an increasing proportion of residents aged 65 and older — part of what the California Department of Finance Demographic Research Unit tracks as the state's broader shift toward an older population. The community infrastructure is growing to match.</p>
+
+<h2>What the Downsizing Process Looks Like in Temecula</h2>
+<p>I tell every senior client the same thing: don't wait until you're forced to move. It's far better to make this plan while you have the time, energy, and ability to make your own decisions — not in the middle of a health event or family crisis.</p>
+<p>Here's what a typical Temecula downsizing journey looks like from a process standpoint:</p>
+<ol>
+<li><strong>Prepare your current home for sale.</strong> For sellers in Temecula and Riverside County, required disclosures need to be prepared early — including the Transfer Disclosure Statement (TDS), Natural Hazard Disclosure Statement (NHDS), and any HOA documents if applicable. For homes built before 1978, federal law under the Residential Lead-Based Paint Hazard Reduction Act requires a lead-based paint disclosure and EPA pamphlet. The California Department of Real Estate RE 6 guide covers all required disclosures in detail.</li>
+<li><strong>Get pre-approved before you tour.</strong> I always recommend getting fully pre-approved before touring homes — it clarifies your real budget and puts you in a stronger position when the right property comes along.</li>
+<li><strong>Open escrow with a title company.</strong> In California, closings are handled through a title or escrow company — not an attorney. Your title company will conduct a title search, issue a preliminary title report, coordinate loan documents, manage signing, collect and disburse funds, and submit the grant deed to the Riverside County Recorder for official recording. The California Land Title Association publishes consumer guides on what to expect from this process.</li>
+<li><strong>Navigate the inspection and disclosure review period.</strong> Buyers have a contractual period to review disclosures and inspection reports, and may negotiate repairs or credits. California Civil Code §§ 1102–1102.17 governs seller disclosure obligations and buyer cancellation rights — your agent and escrow officer will walk you through the timeline.</li>
+<li><strong>Close and move into your new home.</strong> Once all conditions are satisfied, funds are disbursed, the deed records, and you get the keys.</li>
+</ol>
+
+<h3>A Note on Property Transfer Tax</h3>
+<p>Riverside County imposes a documentary transfer tax under California Revenue and Taxation Code § 11911. The official rate is documented by the Riverside County Auditor-Controller/Recorder — check their current documentation for the exact figure and any city-level add-on applicable to Temecula.</p>
+<p>Who pays it? That's a matter of contract negotiation, not state law. Local custom in Southern California often allocates this cost to the seller, but the California Association of REALTORS® and Nolo both emphasize that it's negotiable and can be assigned to either party — or split — in the purchase agreement. Don't assume; confirm it in your contract.</p>
+<p>The same principle applies to other closing cost categories: escrow fees, title insurance premiums, and HOA transfer fees are all allocation-by-agreement. Every situation is different, and the only way to know what your specific transaction will look like is to review the numbers with someone who knows this market. That's exactly what I do in a personalized consultation — not a generic estimate on a blog.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Is Temecula a good place to retire if I want Wine Country vibes but can't afford the beach?</h3>
+<p>Yes — Temecula gives you genuine Wine Country access (dozens of local wineries and tasting rooms), a Mediterranean climate with mild winters, and a cost of living below the California statewide average, according to California Budget &amp; Policy Center data. You're trading ocean proximity for a significantly lower housing cost, newer home stock, and a growing senior community — a trade many retirees find well worth it.</p>
+<h3>How does the cost of living in Temecula compare to San Diego or Orange County for retirees?</h3>
+<p>Temecula's housing costs and overall cost of living track meaningfully below San Diego coastal communities like Carlsbad and Orange County cities like Irvine, based on the most recent data from Redfin's Data Center and Zillow Research. For retirees on fixed incomes, that gap can translate directly into mortgage elimination or a larger financial cushion in retirement.</p>
+<h3>What kind of senior-friendly housing options are available in Temecula?</h3>
+<p>Temecula and surrounding communities — Murrieta, Menifee, and Wildomar — have a strong inventory of single-story homes, newer construction with age-friendly features (low-step entries, wider hallways), and HOA-maintained communities that reduce exterior upkeep. Active adult and 55+ communities exist throughout the broader area; a local agent can match you to specific neighborhoods based on your priorities.</p>
+<h3>Can I transfer my low property tax base from my current California home if I downsize to Temecula?</h3>
+<p>Possibly, yes. California's Proposition 19 allows qualifying homeowners aged 55 and older to transfer their existing property tax base to a new primary residence anywhere in the state, subject to specific conditions including timelines and value comparisons. The California State Board of Equalization publishes the official eligibility rules — review them with a tax advisor before making any assumptions about your specific situation.</p>
+<h3>Are there good hospitals and medical services near Temecula for seniors with ongoing health needs?</h3>
+<p>Temecula Valley Hospital provides local acute care, and larger medical systems in Murrieta and the broader Riverside County region offer specialist access and emergency services. The City of Temecula also supports senior programs and the Riverside Transit Agency provides paratransit services for seniors with mobility needs — verify current offerings at temeculaca.gov.</p>
+<h3>Who usually pays the property transfer tax in a Temecula home sale — buyer or seller?</h3>
+<p>It's negotiable. Local custom in Southern California often places the documentary transfer tax on the seller, but the California Association of REALTORS® and authoritative legal sources like Nolo confirm this is a matter of contract negotiation — not a statutory requirement. The Riverside County rate is set under California Revenue and Taxation Code § 11911; confirm the current rate and who's paying it in your specific purchase agreement.</p>
+
+<p>Temecula is genuinely one of the best-positioned markets in Southern California for seniors who want to downsize without downgrading their lifestyle. Wine Country access, a growing senior community, a housing stock built for retirement living, and a cost of living that coastal cities simply can't match — it's all here.</p>
+<p>The right move depends on your goals, your finances, your family situation, and your timing. Sometimes my best advice is to move forward now; sometimes it's to wait. The only way to know which applies to you is to have that conversation. I'd love to be the one you have it with.</p>
+
+<div class="cta-box">
+  <p>Ready to explore what downsizing to Temecula could look like for you? Let's run through your options together.</p>
+  <button class="btn-gold" onclick="nav('home');setTimeout(()=>document.getElementById('cs').scrollIntoView({behavior:'smooth'}),80)">Schedule a Free Consultation</button>
+</div>
+
+<div class="disclaimer">
+  <p><strong>About Gabriela Cirby.</strong> Gabriela "Gaby" Cirby is a personable, hardworking, and knowledgeable Realtor serving Temecula, CA and the surrounding Inland Southern California communities. Her experience and dedication have helped clients sell their properties quickly and above asking price, earning their trust for future real estate needs. Gabriela is affiliated with the Cirby Group. Real Broker · 619-379-5544</p>
+  <p>Equal Housing Opportunity. Gabriela Cirby is licensed in California (Department of Real Estate). This article is provided for general informational purposes only and does not constitute legal, tax, or financial advice. Readers should confirm their own figures and eligibility with a licensed attorney, tax advisor, lender, or escrow/closing officer before making any real estate or financial decision.</p>
+</div>`},
+
+  {id:'murrieta-early-move',title:'Relocating to Murrieta Before You Have To',category:'Market Insights',date:'August 4, 2026',
+   image:'images/relocating-to-murrieta-before-necessity-strikes.jpg',thumb:'images/relocating-to-murrieta-before-necessity-strikes-800.jpg',
+   excerpt:"Moving before a health event or life crisis forces your hand gives you more time to sell strategically, more options, and the chance to protect your property tax base.",
+   html:`
+<p class="lede">Moving to Murrieta before a health event or life crisis forces your hand gives you more time to sell strategically, more options in a growing inventory market, and the chance to use tools like Prop 19 to protect your property tax base. Early planning beats reactive moving every time.</p>
+
+<h2>Is it better to relocate to Murrieta by choice rather than by necessity?</h2>
+<p>Yes. Moving to Murrieta before a health event, family pressure, or financial urgency forces your hand gives you control over timing, pricing, and terms. In 2026's more balanced market, sellers who plan ahead can list when conditions favor them, take time to complete California's required disclosures accurately, and explore tax-transfer benefits like Proposition 19 before the clock starts running.</p>
+<p>I tell every client the same thing: it's much better to make a plan while you still have the time, energy, and ability to make your own decisions. The clients who call me after a health scare or a sudden change in circumstances almost always wish they had started six months earlier.</p>
+<p>If you're a Temecula homeowner thinking about a move to Murrieta, here's what you need to know about why sooner beats later, what the process actually looks like, and what financial tools are available to you.</p>
+
+<h2>Why the 2026 Market Rewards Early Movers</h2>
+<p>The housing market has shifted meaningfully since the frenzy years of 2021 and 2022. According to Realtor.com's 2026 National Housing Forecast, national inventory is up nearly 9% year-over-year, and price growth is projected at a modest 2.2%. A Realtor.com market update from August 3, 2026 notes that median list price per square foot is down about 2% compared to a year ago, with more price reductions and more homes for sale than in prior years.</p>
+<p>For Temecula sellers, that means more competition on the listing side. For Murrieta buyers, it means more options and more seller flexibility than you would have seen two or three years ago.</p>
+<p>But here's the thing: waiting doesn't guarantee a better deal. J.P. Morgan's 2026 U.S. Housing Market Outlook projects essentially flat national home prices and continued mortgage rates above 6% throughout the year. Realtor.com's forecast pegs average rates around 6.3% for 2026. Rates are lower than the 7%-plus peaks of 2023, but a sharp drop is not in the forecast. If you're waiting for dramatically better affordability, the data doesn't support that bet.</p>
+<p>Moving by choice means you can time your Temecula listing to a moment that works for you, negotiate a rent-back period if you need extra time, and shop Murrieta's inventory without a deadline hanging over you. Moving under duress means you take what the market gives you.</p>
+
+<h3>What Murrieta's housing stock actually looks like</h3>
+<p>Murrieta's estimated population reached approximately 115,177 in 2023, up from 110,949 in 2020, according to the U.S. Census Bureau. That growth reflects a city that has been building steadily for decades. A significant share of Murrieta's housing was built after 1990, with a notable concentration of homes from 2000 to 2009, per Census ACS housing characteristics data. That's a very different profile from older coastal California cities.</p>
+<p>What that means practically: you'll find master-planned subdivisions with modern layouts, single-story floor plans, HOA-maintained common areas, and community pools and trails. For downsizers coming from a larger Temecula home, these communities offer the lower-maintenance lifestyle most people are looking for. The City of Murrieta's Economic Development materials specifically highlight the city's newer housing stock and growing amenity base as draws for residents planning ahead.</p>
+<p>Healthcare access is another reason to move before you need it. Murrieta is home to Loma Linda University Medical Center – Murrieta and Rancho Springs Medical Center, while Temecula Valley Hospital is just across the city line. The City of Murrieta has been actively growing its base of medical and senior-serving businesses. Being already settled in a community with this infrastructure before a health issue arises is a very different experience than trying to coordinate a move while managing one.</p>
+
+<h3>The market comparison at a glance</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Factor</th><th>Moving by Choice (2026)</th><th>Moving Under Pressure</th></tr></thead>
+<tbody>
+<tr><td>Listing timing</td><td>You choose when to list</td><td>Dictated by circumstances</td></tr>
+<tr><td>Escrow timeline</td><td>Negotiate 30+ days, rent-back options</td><td>May need accelerated close</td></tr>
+<tr><td>Disclosure preparation</td><td>Time to gather permits, records, HOA docs</td><td>Rushed, higher risk of gaps</td></tr>
+<tr><td>Prop 19 planning</td><td>Research eligibility before listing</td><td>May miss filing windows</td></tr>
+<tr><td>Home search in Murrieta</td><td>Browse inventory at your pace</td><td>First available becomes the only option</td></tr>
+<tr><td>Negotiating power</td><td>Can walk away from a bad deal</td><td>Limited leverage</td></tr>
+</tbody></table></div>
+
+<h2>The Selling and Buying Process: What to Expect</h2>
+<p>If you've owned your Temecula home for 10 or 20 years, the transaction process may look different from what you remember. Here's how it flows in a typical Temecula-to-Murrieta move.</p>
+
+<h3>Step 1: Get pre-approved before you tour homes</h3>
+<p>I always recommend getting fully pre-approved before touring homes in Murrieta. It tells you your real budget and puts you in a stronger position when the right property comes along. Verify your numbers with your lender directly, since your rate and qualification will depend on your specific financial picture. You can find general mortgage guidance from the Consumer Financial Protection Bureau's homebuying resources.</p>
+
+<h3>Step 2: List your Temecula home</h3>
+<p>Your agent lists your home using a California Association of REALTORS® Residential Purchase Agreement once you're under contract. Before that, you'll want to complete your seller disclosures. California law requires most sellers of 1-4 unit residential properties to provide a Real Estate Transfer Disclosure Statement (TDS) and a Natural Hazard Disclosure (NHD), among other forms, under California Civil Code §§ 1102–1102.17. The TDS requires you to disclose known material facts and defects about the property's condition.</p>
+<p>For long-time Temecula homeowners, gathering everything that goes into an accurate TDS, including permits for additions, solar lease documents, HOA records, past inspection reports, and repair invoices, can take real time. Moving before necessity means you have that time. Moving under pressure means you're scrambling, and gaps in disclosure can lead to re-negotiations or disputes during escrow. I walk every seller I work with through this process before we ever hit the market.</p>
+
+<h3>Step 3: Open escrow with a title and escrow company</h3>
+<p>California is an escrow state, not an attorney-closing state. That means a neutral title and escrow company holds funds and documents, orders a preliminary title report, obtains payoff demands on existing loans, prorates property taxes and HOA dues, and coordinates recording with the Riverside County Assessor-County Clerk-Recorder. The California Department of Real Estate has consumer guides explaining how escrow works if you want more background.</p>
+<p>Escrow timelines are set by the purchase contract, not by statute. In Riverside County, 30 days is common, though slower markets often allow longer timelines, which is useful when you're coordinating a back-to-back sale and purchase. Planning ahead gives you the flexibility to negotiate those terms rather than accepting whatever the buyer's situation demands.</p>
+
+<h3>Step 4: Understand the documentary transfer tax</h3>
+<p>Riverside County assesses a documentary transfer tax on recorded deeds under California Revenue and Taxation Code §11911 at the state-standard rate of $0.55 per $500 of consideration (or fraction thereof). Temecula and Murrieta do not currently impose an additional city transfer tax, so only the county rate applies, per Riverside County Assessor-County Clerk-Recorder records.</p>
+<p>Who pays this tax is negotiable. California law does not assign it to buyer or seller by default, and the California Association of REALTORS® is clear that allocation is determined by the purchase contract. Local custom in many Southern California transactions places it on the seller, but that is not a legal mandate. Confirm how it's handled in your specific contract with your escrow officer.</p>
+<p>Other closing cost categories you'll encounter include title insurance premiums, escrow fees, recording fees, prorated property taxes, HOA transfer fees, and home warranty costs if applicable. Which party pays which line item is governed by your contract and local custom. For a personalized picture of what your transaction would look like, that's exactly the kind of conversation I have with clients in a one-on-one consultation.</p>
+
+<h3>Step 5: Explore Proposition 19 before you list</h3>
+<p>This step is one most people skip until it's almost too late. California's Proposition 19 allows eligible homeowners, including many 55-and-older downsizers, to transfer their existing taxable assessed value to a replacement home under qualifying conditions. That can significantly reduce the property tax increase you'd otherwise face when buying in Murrieta at current market values.</p>
+<p>Riverside County's assessed value framework is built on Proposition 13, which sets the base levy at 1% of assessed value with annual increases generally capped at 2%, per the California State Board of Equalization. When you buy a new home, it's typically reassessed at current market value. Prop 19 can protect you from that full reassessment, but there are timing and filing requirements. The Riverside County Assessor's Prop 19 guidance and the California Board of Equalization's Prop 19 information are the authoritative sources. Talk to a tax advisor or the county assessor's office before you list, not after. Moving early gives you time to do this right.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Is it better to move from Temecula to Murrieta before I retire, or wait until I absolutely have to downsize?</h3>
+<p>Moving before necessity gives you control over timing, terms, and your home search. In 2026's more balanced market, with higher inventory and more seller flexibility than in prior years, you can shop Murrieta at your own pace rather than taking the first available option. Waiting until a health event or financial pressure forces the move often means accepting worse terms on both the sale and the purchase. My best advice depends on each person's goals, finances, and family situation, but for most Temecula homeowners who are already thinking about it, the right time is usually sooner than they expect.</p>
+<h3>What's the real estate process like when selling my Temecula home and buying in Murrieta at the same time?</h3>
+<p>The typical sequence involves listing your Temecula home, accepting an offer using the California Association of REALTORS® Residential Purchase Agreement, opening escrow with a local title and escrow company, and coordinating your Murrieta purchase in parallel. Escrow timelines are set by contract, commonly around 30 days or more in Riverside County, and in a less frenzied market you have more room to negotiate contingency periods, rent-backs, or extended closings that accommodate a back-to-back move. Getting pre-approved before you start touring Murrieta homes is essential so you know your real budget and can act when the right property comes along.</p>
+<h3>How does the property transfer tax work in Riverside County, and who pays it?</h3>
+<p>Riverside County assesses a documentary transfer tax at $0.55 per $500 of consideration under California Revenue and Taxation Code §11911. Neither Temecula nor Murrieta currently adds a city-level transfer tax on top of that. Who pays is negotiable between buyer and seller in the purchase contract. There is no state statute assigning it to one party, so confirm the allocation in your specific agreement with your escrow officer rather than assuming local custom will apply.</p>
+<h3>What seller disclosure forms do I need to complete in Temecula or Murrieta?</h3>
+<p>California requires most sellers of 1-4 unit residential properties to provide a Real Estate Transfer Disclosure Statement (TDS) under California Civil Code §1102 and a Natural Hazard Disclosure (NHD) under Civil Code §1103, among other forms. You'll also typically complete a Seller Property Questionnaire and additional addenda covering HOA matters, Mello-Roos assessments, smoke and CO detectors, and lead-based paint if the home was built before 1978. Gathering the supporting paperwork, permits, warranties, solar agreements, HOA minutes, and past inspection reports, takes time. Starting early means you can do this thoroughly rather than under pressure.</p>
+<h3>Can Prop 19 help me reduce my property taxes when I move from Temecula to Murrieta?</h3>
+<p>Potentially, yes. California's Proposition 19 allows many homeowners age 55 and older to transfer their existing taxable assessed value to a replacement home, which can reduce the tax increase that would otherwise result from buying at today's market values. There are eligibility requirements, timing windows, and filing deadlines administered by the Riverside County Assessor and the California Board of Equalization. Moving before necessity gives you time to research your eligibility, consult a tax advisor, and structure your transaction to preserve any available tax advantage. Waiting until a crisis forces the move can mean missing the filing window entirely.</p>
+<h3>Are there enough newer, single-story homes in Murrieta for downsizers coming from Temecula?</h3>
+<p>Murrieta has a substantial inventory of homes built after 1990, with a notable concentration from 2000 to 2009, according to Census ACS housing data. That means you'll find master-planned communities with modern layouts, single-story options, and HOA-maintained amenities that are well-suited for a lower-maintenance lifestyle. In the current 2026 market, with inventory higher than it was during the 2021-2023 period, buyers have more options and more time to find the right fit than they would have had in prior years.</p>
+
+<h2>Make the Move on Your Terms</h2>
+<p>The clients who move to Murrieta by choice, before a health event or life change makes it urgent, consistently have a smoother experience than those who wait. They have time to prepare accurate disclosures, explore Prop 19, negotiate favorable escrow terms, and find a home that genuinely fits their next chapter rather than just the next available option.</p>
+<p>If you're a Temecula homeowner who's been thinking about this move, let's talk through your specific situation before you need to act. Every recommendation I make depends on your goals, finances, family situation, and timing. There's no generic answer, but there is a right answer for you.</p>
+
+<div class="cta-box">
+  <p>Ready to start planning your move to Murrieta? Let's talk through your timeline and options.</p>
+  <button class="btn-gold" onclick="nav('home');setTimeout(()=>document.getElementById('cs').scrollIntoView({behavior:'smooth'}),80)">Schedule a Free Consultation</button>
+</div>
+
+<div class="disclaimer">
+  <p><strong>About Gabriela Cirby.</strong> Gabriela "Gaby" Cirby is a personable, hardworking, and knowledgeable Realtor serving Temecula, CA, and the surrounding Southwest Riverside County communities. Her experience and dedication have helped clients sell their properties quickly and above asking price, earning their trust for future real estate needs. Gabriela is affiliated with the Cirby Group at Real Broker. Real Broker · 619-379-5544</p>
+  <p>Equal Housing Opportunity. Gabriela Cirby is licensed in California, regulated by the California Department of Real Estate. This article is general information only and does not constitute legal, tax, or financial advice. Confirm your specific numbers and eligibility with your attorney, tax advisor, lender, or escrow and title officer before making any transaction decisions.</p>
+</div>`},
+
+  {id:'wine-country-living',title:'Temecula Wine Country Lifestyle: More Than Vineyards',category:'Lifestyle',date:'July 22, 2026',
+   image:'images/temecula-wine-country-lifestyle-55-plus.jpg',thumb:'images/temecula-wine-country-lifestyle-55-plus-800.jpg',
+   excerpt:"Top-rated dining, outdoor recreation, healthcare through UC San Diego Health, and city-run senior programs — all within 10–20 minutes of most vineyard neighborhoods.",
+   html:`
+<p class="lede">Temecula's Wine Country offers far more than tasting rooms. Residents enjoy top-rated dining, outdoor recreation, healthcare access through UC San Diego Health, and city-run senior programs, all within 10–20 minutes of most vineyard neighborhoods. It's a full lifestyle, not just a weekend destination.</p>
+
+<h2>Is Temecula's Wine Country a good place to actually live, not just visit?</h2>
+<p>Yes, and especially if you're over 55. Temecula's Wine Country delivers a full daily lifestyle: walkable vineyard scenery, serious dining, outdoor recreation, healthcare from a major academic medical network, and city-run senior programs, all within a short drive of most vineyard-area neighborhoods. The wineries are the backdrop, not the whole picture.</p>
+
+<h2>What the Wine Country Lifestyle Actually Looks Like Day to Day</h2>
+<p>Here's what I tell every client who asks me about Wine Country living: the vineyards are what draw you in, but the infrastructure is what keeps you here.</p>
+<p>Temecula Valley is recognized as a distinct Southern California wine region with over 50 wineries producing Mediterranean-style, Rhône, and Bordeaux varietals. The region's first modern commercial vineyard was planted in 1968, and today it has evolved into a destination with resort lodging, event venues, and tasting rooms that draw visitors from across Southern California and beyond.</p>
+<p>According to the most recent comprehensive tourism data, visitor spending in Temecula Valley exceeded $1 billion in 2023, supporting over 7,000 local jobs. That economic base funds the kind of amenities — restaurants, spas, golf, entertainment — that make a place genuinely livable, not just scenic.</p>
+
+<h3>Dining: Old Town and Beyond</h3>
+<p>Old Town Temecula is a concentrated district of locally owned restaurants, wine bars, breweries, and boutique shops that most Wine Country residents use as their main dining hub. It's roughly 10–20 minutes from the core vineyard corridors along Rancho California Road and De Portola Road, depending on where you are and the time of day.</p>
+<p>Weekday mornings and non-holiday periods are noticeably quieter on the Wine Country roads, a detail locals use to time their drives into town for dinner reservations or appointments. Weekend afternoons during peak season bring more visitor traffic, so planning around that rhythm becomes second nature quickly.</p>
+<p>The Pechanga Resort Casino adds another layer: multiple full-service restaurants and entertainment venues that residents use regularly, not just for special occasions.</p>
+
+<h3>Recreation for Active Adults</h3>
+<p>Wine tasting is one activity among many. Here's what I see my clients actually doing on a regular basis once they're settled in Wine Country:</p>
+<ul>
+<li>Golf at Journey at Pechanga and nearby public courses</li>
+<li>Hot air balloon rides — a genuine local tradition, not just a tourist gimmick</li>
+<li>Horseback riding and guided trail rides through the vineyard hills</li>
+<li>Cycling routes through the estate corridors</li>
+<li>Spa resorts offering wellness programs within the Wine Country footprint</li>
+<li>Walking trails and parks operated by the City of Temecula Community Services Department</li>
+</ul>
+<p>The city's Community Services Department also runs senior fitness classes, social clubs, and cultural programs out of central Temecula, easily accessible from most Wine Country neighborhoods. These aren't afterthoughts; they're organized, ongoing programs that give residents real social infrastructure.</p>
+<p>The busiest tourism seasons run from spring through fall, with wine festivals, harvest celebrations, and hot air balloon events concentrated in those months. If you live here, you learn to enjoy the energy on weekends and reclaim the weekday calm. It's a rhythm that most of my Wine Country clients come to love.</p>
+
+<h3>Healthcare Access: Closer Than You'd Expect</h3>
+<p>This is one of the first questions I get from buyers over 55, and the answer is genuinely reassuring. UC San Diego Health operates a clinic and primary/specialty care location in Temecula, giving residents access to a major academic medical center's network without driving into San Diego for every appointment.</p>
+<p>Temecula Valley Hospital and other medical facilities are generally within that same 10–20 minute drive window from most vineyard neighborhoods, using the Winchester Road and Temecula Parkway (CA-79) corridors. Everyday shopping — major grocery stores, pharmacies, big-box stores — sits along those same corridors.</p>
+<p>That combination of academic medical access and practical everyday convenience is harder to find than people expect in a semi-rural setting. It's a real differentiator for Wine Country versus other scenic retirement destinations.</p>
+
+<h2>What Buyers and Sellers Need to Know About Wine Country Transactions</h2>
+<p>If you're considering buying or selling in Temecula's Wine Country, there are a few local transaction details that differ from standard suburban purchases. I walk every client through these before we get to the contract stage.</p>
+
+<h3>Property Characteristics That Affect the Process</h3>
+<p>Many Wine Country homes sit on private wells and septic systems rather than city sewer. That's not a dealbreaker, but it does mean your inspection period needs to include specialized well and septic inspections in addition to a standard home inspection. Buyers should budget time for those, and sellers should be prepared to disclose the condition of those systems upfront.</p>
+<p>Under California Civil Code §1102 et seq., sellers of most 1–4 unit residential properties must provide a Transfer Disclosure Statement (TDS) disclosing known material facts and property conditions. In Wine Country, that often extends to well and septic status, proximity to agricultural operations (noise, pesticide use), and propane systems. Many Riverside County brokerages use farm and rural property disclosure addenda specifically for these situations.</p>
+<p>California also requires a Natural Hazard Disclosure (NHD) for properties in specified hazard zones. Many Wine Country properties fall within Very High Fire Hazard Severity Zones as mapped by CAL FIRE, so that disclosure is a routine part of local transactions. Sellers who skip or understate these disclosures create real legal exposure — this is an area where working with an agent who knows the local forms matters.</p>
+
+<h3>The Closing Process in Riverside County</h3>
+<p>Here's a simplified look at how a Temecula Wine Country closing typically flows:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Stage</th><th>What Happens</th><th>Wine Country Notes</th></tr></thead>
+<tbody>
+<tr><td>Offer &amp; Acceptance</td><td>Buyer and seller sign a CA purchase agreement</td><td>Cost allocations (transfer tax, escrow fees) are negotiated here, not set by law</td></tr>
+<tr><td>Open Escrow</td><td>Title/escrow company receives agreement; buyer deposits earnest money</td><td>Same process as standard CA residential purchase</td></tr>
+<tr><td>Title Search</td><td>Preliminary title report identifies liens, easements, recorded covenants</td><td>Agricultural easements and water rights may appear on rural parcels</td></tr>
+<tr><td>Disclosures</td><td>Seller delivers TDS, NHD, and local addenda</td><td>Well, septic, propane, and right-to-farm disclosures common here</td></tr>
+<tr><td>Inspections</td><td>Buyer's contingency period; results may trigger negotiation</td><td>Well and septic inspections are standard additions</td></tr>
+<tr><td>Loan &amp; Appraisal</td><td>Lender orders appraisal; title prepares lender's title insurance</td><td>Rural properties with acreage can require specialized appraisers</td></tr>
+<tr><td>Signing &amp; Funding</td><td>Parties sign; lender wires funds; deed records</td><td>Riverside County documentary transfer tax collected at recording</td></tr>
+</tbody></table></div>
+<p>On the transfer tax: Riverside County assesses a documentary transfer tax under California Revenue and Taxation Code §11911 at $0.55 per $500 of property value (or fraction thereof) when the deed records. Temecula does not currently levy a separate city transfer tax on top of that. The Riverside County Auditor-Controller administers the tax, but who pays it — buyer or seller — is determined by the purchase contract, not by statute. It's a negotiable item, and I always make sure my clients understand that before we write or accept an offer.</p>
+<p>The California Land Title Association provides guidance on how title companies coordinate these transactions, including the preliminary title report, lender's title insurance, and the final recording process. For buyers financing a purchase, that coordination between your lender and the title/escrow company is what drives the closing timeline.</p>
+<p>If you're relocating from out of state, the California closing process — with a neutral escrow company managing the transaction rather than a closing attorney — can feel unfamiliar. That's exactly the kind of thing I walk clients through before we even get to the offer stage.</p>
+<p>One more thing on commissions: California law does not set real estate commission rates. All broker compensation is fully negotiable and set in your listing or buyer's representation agreement. If you want to understand what working with me looks like and what's involved, let's have that conversation directly — it's not something I'd reduce to a number on a blog post.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Is Temecula's Wine Country a good place to live if I'm over 55 and want healthcare and restaurants, not just vineyards?</h3>
+<p>It genuinely is. UC San Diego Health operates a clinic and specialty care location in Temecula, and Temecula Valley Hospital is within 10–20 minutes of most vineyard neighborhoods. Old Town Temecula has dozens of locally owned restaurants and wine bars, and the City of Temecula runs senior fitness classes and social programs through its Community Services Department. The wineries are part of the backdrop, not the whole lifestyle.</p>
+<h3>What recreational activities besides wine tasting can I do in Temecula Wine Country?</h3>
+<p>Quite a bit. Residents regularly use golf courses including Journey at Pechanga, hot air balloon companies, guided horseback trail rides, spa resorts, and cycling routes through the vineyard corridors. The City of Temecula also operates parks, walking trails, and organized senior recreation programs. The tourism-driven infrastructure means there's more to do here than in most comparably sized semi-rural communities.</p>
+<h3>Are there 55+ or active adult communities near Temecula's Wine Country?</h3>
+<p>Formal age-restricted 55+ communities are more common in adjacent cities like Murrieta and Menifee, but many buyers over 55 choose Wine Country homes specifically because of the lifestyle, single-story layouts, lower-maintenance properties on acreage, and proximity to medical services. Whether you want an age-restricted community or a Wine Country estate, your options depend on your priorities, and that's worth a real conversation about what fits your situation.</p>
+<h3>How does the property transfer tax work when I buy or sell in Temecula Wine Country?</h3>
+<p>Riverside County collects a documentary transfer tax under California Revenue and Taxation Code §11911 at $0.55 per $500 of property value when the deed records. Temecula does not add a separate city transfer tax. Who pays, buyer or seller, is not set by law; it's negotiated in the purchase contract. Local custom often places it on the seller's side, but that is custom only and can be written either way in your agreement.</p>
+<h3>What does California's seller disclosure require for a Temecula Wine Country property?</h3>
+<p>Under California Civil Code §1102 et seq., sellers of most 1–4 unit residential properties must provide a Transfer Disclosure Statement (TDS) covering known material facts and property conditions. In Wine Country, that typically includes well and septic system status, propane systems, proximity to agricultural operations, and wildfire risk. A Natural Hazard Disclosure (NHD) is also required, and many Wine Country properties fall within Very High Fire Hazard Severity Zones under CAL FIRE's mapping. Riverside County brokerages commonly use farm and rural property addenda for these transactions.</p>
+<h3>How busy is Temecula's Wine Country year-round, and does tourism affect daily life?</h3>
+<p>The busiest periods run from spring through fall, with wine festivals, harvest events, and balloon festivals drawing regional visitors primarily on weekends. Weekday mornings and non-holiday periods are noticeably quieter on the core Wine Country corridors. Most residents adapt quickly to the rhythm, enjoying the energy when it's there and planning errands and appointments around the quieter windows.</p>
+
+<p>Temecula's Wine Country is one of the most livable semi-rural settings in Southern California, and it's genuinely well-suited for buyers over 55 who want scenery, lifestyle, and real-world infrastructure in the same zip code. Whether you're exploring a move here or thinking about selling a Wine Country property, the details matter, and I know this market well.</p>
+
+<div class="cta-box">
+  <p>Ready to explore what Wine Country living could look like for you? Let's talk through your goals, timeline, and the right neighborhoods.</p>
+  <button class="btn-gold" onclick="nav('home');setTimeout(()=>document.getElementById('cs').scrollIntoView({behavior:'smooth'}),80)">Schedule a Free Consultation</button>
+</div>
+
+<div class="disclaimer">
+  <p><strong>About Gabriela Cirby.</strong> Gabriela "Gaby" Cirby is a personable, hardworking, and knowledgeable Realtor serving Temecula, CA and the surrounding Riverside County communities. Her experience and dedication have helped her clients sell their properties quickly and above asking price, earning their trust for future real estate needs. Gaby is affiliated with the Cirby Group. Real Broker · 619-379-5544</p>
+  <p>Equal Housing Opportunity. Gabriela Cirby is licensed in California, Department of Real Estate. This article is general information only and does not constitute legal, tax, or financial advice. Confirm all costs, disclosures, and transaction details with your attorney, tax advisor, lender, or escrow/closing officer.</p>
+</div>`},
+
   {id:'s1',title:'What to Look For in a 55+ Community (Beyond the Brochure)',category:"Buyer's Guide",date:'June 15, 2025',excerpt:"The amenities photos look gorgeous. But what's the actual day-to-day like? Here's what Gabriela looks at that the brochure won't tell you.",body:`When clients first reach out, they usually come with a list of communities they found online. The marketing for most of them is excellent — gleaming pools, smiling residents, beautifully staged homes.
 
 But after helping hundreds of families find the right fit, I've learned that the things that make a community truly great almost never show up in a brochure.
@@ -834,7 +1116,7 @@ function renderBlogs(){
   const grid=document.getElementById('blogGrid');
   grid.innerHTML=SEED_POSTS.map(p=>`
     <div class="bcard" onclick="openPost('${p.id}')">
-      <div class="bthumb" style="background-image:url('${p.image}')"><span class="btag">${p.category}</span></div>
+      <div class="bthumb" style="background-image:url('${p.thumb||p.image}')"><span class="btag">${p.category}</span></div>
       <div class="bbody">
         <div class="bdate">${p.date}</div>
         <h3>${p.title}</h3>
@@ -850,7 +1132,10 @@ function openPost(id){
   document.getElementById('blogHeroImg').style.backgroundImage=`url('${post.image}')`;
   document.getElementById('blogTitle').textContent=post.title;
   document.getElementById('blogMeta').textContent=`${post.category} · ${post.date}`;
-  document.getElementById('blogBody').innerHTML=post.body.split(/\n\n+/).map(p=>`<p>${p.trim()}</p>`).join('');
+  // Posts may supply either `html` (full markup) or `body` (plain text, blank-line separated)
+  document.getElementById('blogBody').innerHTML = post.html
+    ? post.html
+    : post.body.split(/\n\n+/).map(p=>`<p>${p.trim()}</p>`).join('');
   document.getElementById('blog-list').style.display='none';
   document.getElementById('blogReadView').classList.add('show');
   window.scrollTo(0,0);
